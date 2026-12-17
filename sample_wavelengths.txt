@@ -1,0 +1,4 @@
+Example only — Sentinel-2 11-band centre wavelengths in nm:
+443, 490, 560, 665, 705, 740, 783, 842, 865, 1610, 2190
+
+Always verify the band order and wavelengths from your own GeoTIFF metadata.
